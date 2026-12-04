@@ -52,3 +52,4 @@ In terminal :
 uv add -r requirements.txt
 ```
 
+![alt text](image.png)
