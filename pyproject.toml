@@ -1,0 +1,23 @@
+[project]
+name = "langchain-on"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "gaurlakshya795262008", email = "gaurlakshya795@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.5.4",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+langchain-on = "langchain_on:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
